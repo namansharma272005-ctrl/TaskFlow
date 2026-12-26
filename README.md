@@ -17,8 +17,29 @@ A modern project management application built with **React, ASP.NET Core Web API
 
 ## Screenshots
 
-### Dashboard
+### 1. Login
+![TaskFlow Login](screenshots/login.png)
+
+### 2. Registration
+![TaskFlow Registration](screenshots/register.png)
+
+### 3. Dashboard
 ![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### 4. Project Management
+![TaskFlow Projects](screenshots/projects.png)
+
+### 5. Add New Task
+![TaskFlow Add Task](screenshots/add-task.png)
+
+### 6. Kanban Board
+![TaskFlow Kanban Board](screenshots/kanban-board.png)
+
+### 7. Team Members
+![TaskFlow Team Members](screenshots/team-members.png)
+
+### 8. Dashboard After Task Completion
+![TaskFlow Completed Dashboard](screenshots/dashboard-completed.png)
 
 ## Technology Stack
 
