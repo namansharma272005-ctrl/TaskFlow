@@ -15,6 +15,11 @@ A modern project management application built with **React, ASP.NET Core Web API
 - **Responsive UI:** Modern dashboard interface designed for different screen sizes.
 - **Authorization:** Project ownership restrictions protect project management operations.
 
+## Screenshots
+
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
